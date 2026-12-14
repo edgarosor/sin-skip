@@ -137,7 +137,56 @@ function Intro() {
     </AnimatePresence>
   );
 }
+async function stripe(payload) {
+  const response = await fetch("/api/checkout", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  if (!response.ok) throw Error();
+  return response.json();
+}
 function App() {
+  const [busy, setBusy] = state(false),
+    [error, setError] = state("");
+  async function pay() {
+    setBusy(true);
+    setError("");
+    try {
+      const ids = cart.map((x) => x.id);
+      const { url } = await stripe({ ids });
+      if (!url?.startsWith("https://checkout.stripe.com/")) throw Error();
+      sessionStorage.setItem("checkout-items", JSON.stringify(ids));
+      location.assign(url);
+    } catch {
+      setError("Stripe no está disponible. Conservamos tu carrito.");
+      setBusy(false);
+    }
+  }
+  useEffect(() => {
+    const query = new URLSearchParams(location.search);
+    if (!query.has("checkout")) return;
+    history.replaceState(null, "", location.pathname);
+    if (query.get("checkout") === "cancel") {
+      P("Carrito");
+      return;
+    }
+    const session = query.get("session_id");
+    if (!session) return;
+    P("Comprobando pago");
+    stripe({ session })
+      .then(({ paid }) => {
+        if (!paid) throw Error();
+        const ids = JSON.parse(
+          sessionStorage.getItem("checkout-items") || "[]",
+        );
+        C((prev) => prev.filter((x) => !ids.includes(x.id)));
+        sessionStorage.removeItem("checkout-items");
+        P("Prueba completada");
+      })
+      .catch(() => P("Pago sin confirmar"));
+  }, []);
+
   const [i, I] = state(0),
     [a, A] = state(initial || works[0]),
     [r, R] = state(0),
@@ -638,50 +687,26 @@ function App() {
                           Total {money(total + shipping)}
                         </h3>
                       </div>
-                      {panel === "Carrito" ? (
-                        <button className="cta" onClick={() => P("Envío")}>
-                          Finalizar compra <ArrowRight />
-                        </button>
-                      ) : (
-                        <form
-                          onSubmit={(e) => {
-                            e.preventDefault();
-                            C([]);
-                            P("Pedido simulado");
-                          }}
-                        >
-                          <p>Demostración sin cobro. Usa datos ficticios.</p>
-                          {[
-                            "Nombre",
-                            "Correo electrónico",
-                            "Dirección",
-                            "Ciudad",
-                            "Código postal",
-                          ].map((v, j) => (
-                            <input
-                              key={v}
-                              required
-                              aria-label={v}
-                              placeholder={v}
-                              type={j === 1 ? "email" : "text"}
-                              pattern={j === 4 ? "[0-9]{5}" : ".*\\S.*"}
-                            />
-                          ))}
-                          <button className="cta my-5">
-                            Confirmar simulación
-                          </button>
-                          <button type="button" onClick={() => P("Carrito")}>
-                            Volver al carrito
-                          </button>
-                        </form>
-                      )}
+                      <p>Modo de prueba. No se realizará ningún cargo.</p>
+                      <button
+                        className="cta mt-4"
+                        disabled={busy}
+                        onClick={pay}
+                      >
+                        {busy ? "Abriendo Stripe…" : "Probar pago con Stripe"}{" "}
+                        <ArrowRight />
+                      </button>
+                      {error && <p role="alert">{error}</p>}
                     </>
                   )}
-                  {panel === "Pedido simulado" && (
+                  {panel === "Prueba completada" && (
                     <p>
-                      Has completado la demostración. No se ha realizado ningún
-                      cargo ni se enviará el pedido.
+                      Stripe confirmó el pago de prueba. No hay cargo ni envío
+                      real.
                     </p>
+                  )}
+                  {panel === "Pago sin confirmar" && (
+                    <p>No se pudo verificar el pago. Conservamos tu carrito.</p>
                   )}
                 </>
               )}

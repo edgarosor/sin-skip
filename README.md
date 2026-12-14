@@ -1,6 +1,5 @@
-# SIN SKIP · Cuadros musicales
-Con Node 24, ejecuta `npm ci`, `npm run dev` o `npm run build`. Publica dist completo en un servidor estático. El build genera el índice y 16 páginas con título y metadescripción propios. Para crear una copia HTML autónoma tras compilar, ejecuta `node pack.cjs`.
+# SIN SKIP · Stripe Checkout en pruebas
 
-Edita catalog.json para cambiar textos, nombres y Spotify. Las fotos de producto proceden de Cuadros-Tienda. Los tres interiores son imágenes generadas para la tienda. La vista en pared es orientativa.
+Usa Node 24, npm ci, node --test checkout.test.js y npm run build. Despliega este directorio completo en Vercel. El sitio y la función /api/checkout deben compartir dominio. Configura STRIPE_SECRET_KEY como secreto de prueba en el alojamiento y STORE_ORIGIN con la URL HTTPS del sitio sin barra final. Vuelve a desplegar. No incluyas secretos en Git ni en variables VITE_.
 
-Precio de oferta de 9,45 € (50 % sobre 18,90 €) y envío peninsular de 4,90 € gratis desde 75 €, configurables en src.jsx. El formulario no cobra ni almacena pedidos. Favoritos y carrito se guardan en el navegador. Antes de vender, revisa las características físicas, prueba los QR impresos y confirma las autorizaciones de uso de portadas, logotipos y marcas.
+Solo admite modo de prueba. Comprueba el pago y la cancelación en Stripe. Antes de vender hay que implementar la gestión de pedidos con webhooks verificados, validar la cobertura de envío peninsular (actualmente permite toda España) y confirmar los permisos de las portadas. GitHub Pages por sí solo no ejecuta la función.
