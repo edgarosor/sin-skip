@@ -34,7 +34,7 @@ export function order(ids, address, token, origin) {
   };
   return {
     mode: "payment",
-    payment_method_types: ["card"],
+    allowed_payment_method_types: ["card"],
     adaptive_pricing: { enabled: false },
     locale: "es",
     integration_identifier:
