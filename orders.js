@@ -102,14 +102,23 @@ export async function handler(req, env) {
     Response.json(data, { status, headers: { "Cache-Control": "no-store" } });
   const key = env.STRIPE_SECRET_KEY?.trim(),
     secret = env.STRIPE_WEBHOOK_SECRET?.trim(),
-    origin = env.STORE_ORIGIN;
-  const enabled =
-    /^(sk|rk)_live_/.test(key || "") &&
-    secret?.startsWith("whsec_") &&
-    /^https:\/\/[a-z0-9.-]+$/.test(origin || "");
+    origin = env.STORE_ORIGIN || "https://sin-skip.netlify.app";
+  const pending = [];
+  if (!/^(sk|rk)_live_/.test(key || ""))
+    pending.push(
+      !key
+        ? "missing-key"
+        : /^(sk|rk)_test_/.test(key)
+          ? "test-mode"
+          : "key-format",
+    );
+  if (!secret?.startsWith("whsec_"))
+    pending.push(secret ? "signature-format" : "missing-signature");
+  if (!/^https:\/\/[a-z0-9.-]+$/.test(origin)) pending.push("origin");
   const webhook = new URL(req.url).pathname.endsWith("/webhook");
   if (req.method !== "POST") return reply({}, 405);
-  if (!enabled) return reply({ error: "Pendiente de activación" }, 503);
+  if (pending.length)
+    return reply({ error: "Pendiente de activación", pending }, 503);
   const stripe = new Stripe(key, { timeout: 8000, maxNetworkRetries: 1 });
   if (webhook) {
     let event;
