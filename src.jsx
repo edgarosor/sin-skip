@@ -719,8 +719,9 @@ function App() {
                             required
                           />
                         ))}
+                        <p className="mt-4">Pago con tarjeta o Apple Pay en dispositivos compatibles.</p>
                         <button className="cta mt-4" disabled={busy}>
-                          {busy ? "Abriendo Stripe…" : "Continuar a Stripe"}{" "}
+                          {busy ? "Abriendo Stripe…" : "Pagar con Stripe"}{" "}
                           <ArrowRight />
                         </button>
                       </form>
