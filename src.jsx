@@ -137,7 +137,68 @@ function Intro() {
     </AnimatePresence>
   );
 }
+async function stripe(payload) {
+  const response = await fetch("/api/checkout", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  if (!response.ok) throw Error();
+  return response.json();
+}
 function App() {
+  const [busy, setBusy] = state(false),
+    [error, setError] = state("");
+  const [ref, setRef] = state("");
+  async function pay(event) {
+    event.preventDefault();
+    const address = Object.fromEntries(new FormData(event.currentTarget));
+    if (
+      !/^(?!07|35|38)(0[1-9]|[1-4][0-9]|50)[0-9]{3}$/.test(address.postal_code)
+    ) {
+      setError("Solo enviamos a España peninsular. Revisa el código postal.");
+      return;
+    }
+    setBusy(true);
+    setError("");
+    try {
+      const ids = cart.map((x) => x.id);
+      const token = crypto.randomUUID();
+      sessionStorage.setItem("order-proof", token);
+      const { url } = await stripe({ ids, address, token });
+      if (!url?.startsWith("https://checkout.stripe.com/")) throw Error();
+      sessionStorage.setItem("checkout-items", JSON.stringify(ids));
+      location.assign(url);
+    } catch {
+      setError("Stripe no está disponible. Conservamos tu carrito.");
+      setBusy(false);
+    }
+  }
+  useEffect(() => {
+    const query = new URLSearchParams(location.search);
+    if (!query.has("checkout")) return;
+    history.replaceState(null, "", location.pathname);
+    if (query.get("checkout") === "cancel") {
+      P("Carrito");
+      return;
+    }
+    const session = query.get("session_id");
+    if (!session) return;
+    P("Comprobando pago");
+    stripe({ session, token: sessionStorage.getItem("order-proof") })
+      .then(({ paid, reference }) => {
+        if (!paid) throw Error();
+        const ids = JSON.parse(
+          sessionStorage.getItem("checkout-items") || "[]",
+        );
+        C((prev) => prev.filter((x) => !ids.includes(x.id)));
+        sessionStorage.removeItem("checkout-items");
+        setRef(reference);
+        P("Pago confirmado");
+      })
+      .catch(() => P("Pago sin confirmar"));
+  }, []);
+
   const [i, I] = state(0),
     [a, A] = state(initial || works[0]),
     [r, R] = state(0),
@@ -638,49 +699,41 @@ function App() {
                           Total {money(total + shipping)}
                         </h3>
                       </div>
-                      {panel === "Carrito" ? (
-                        <button className="cta" onClick={() => P("Envío")}>
-                          Finalizar compra <ArrowRight />
+                      <form onSubmit={pay}>
+                        <h3>Dirección de envío</h3>
+                        <p>Solo España peninsular</p>
+                        {[
+                          ["name", "Nombre y apellidos", "name"],
+                          ["line1", "Calle, número y piso", "street-address"],
+                          ["city", "Localidad", "address-level2"],
+                          ["postal_code", "Código postal", "postal-code"],
+                        ].map(([key, title, auto]) => (
+                          <input
+                            key={key}
+                            name={key}
+                            aria-label={title}
+                            autoComplete={auto}
+                            placeholder={title}
+                            minLength={2}
+                            maxLength={key === "postal_code" ? 5 : 120}
+                            required
+                          />
+                        ))}
+                        <button className="cta mt-4" disabled={busy}>
+                          {busy ? "Abriendo Stripe…" : "Continuar a Stripe"}{" "}
+                          <ArrowRight />
                         </button>
-                      ) : (
-                        <form
-                          onSubmit={(e) => {
-                            e.preventDefault();
-                            C([]);
-                            P("Pedido simulado");
-                          }}
-                        >
-                          <p>Demostración sin cobro. Usa datos ficticios.</p>
-                          {[
-                            "Nombre",
-                            "Correo electrónico",
-                            "Dirección",
-                            "Ciudad",
-                            "Código postal",
-                          ].map((v, j) => (
-                            <input
-                              key={v}
-                              required
-                              aria-label={v}
-                              placeholder={v}
-                              type={j === 1 ? "email" : "text"}
-                              pattern={j === 4 ? "[0-9]{5}" : ".*\\S.*"}
-                            />
-                          ))}
-                          <button className="cta my-5">
-                            Confirmar simulación
-                          </button>
-                          <button type="button" onClick={() => P("Carrito")}>
-                            Volver al carrito
-                          </button>
-                        </form>
-                      )}
+                      </form>
+                      {error && <p role="alert">{error}</p>}
                     </>
                   )}
-                  {panel === "Pedido simulado" && (
+                  {panel === "Pago confirmado" && (
+                    <p>Gracias por tu compra. Tu referencia es {ref}.</p>
+                  )}
+                  {panel === "Pago sin confirmar" && (
                     <p>
-                      Has completado la demostración. No se ha realizado ningún
-                      cargo ni se enviará el pedido.
+                      No se pudo verificar el pago. Comprueba el cargo antes de
+                      volver a pagar. Conservamos tu carrito.
                     </p>
                   )}
                 </>
