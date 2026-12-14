@@ -100,8 +100,8 @@ export async function register(client, s) {
 export async function handler(req, env) {
   const reply = (data, status = 200) =>
     Response.json(data, { status, headers: { "Cache-Control": "no-store" } });
-  const key = env.STRIPE_SECRET_KEY,
-    secret = env.STRIPE_WEBHOOK_SECRET,
+  const key = env.STRIPE_SECRET_KEY?.trim(),
+    secret = env.STRIPE_WEBHOOK_SECRET?.trim(),
     origin = env.STORE_ORIGIN;
   const enabled =
     /^(sk|rk)_live_/.test(key || "") &&
@@ -119,7 +119,7 @@ export async function handler(req, env) {
         req.headers.get("stripe-signature"),
         secret,
       );
-    } catch {
+    } catch (error) {
       return reply({}, 400);
     }
     if (
@@ -152,7 +152,7 @@ export async function handler(req, env) {
     let body;
     try {
       body = order(ids, address, token, origin);
-    } catch {
+    } catch (error) {
       return reply(
         { error: "Revisa la dirección y el código postal peninsular." },
         400,
@@ -166,7 +166,14 @@ export async function handler(req, env) {
     if (!s.livemode || !s.url?.startsWith("https://checkout.stripe.com/"))
       throw Error();
     return reply({ url: s.url });
-  } catch {
+  } catch (error) {
+    console.error(
+      "checkout",
+      error.type,
+      error.code,
+      error.param,
+      error.statusCode,
+    );
     return reply({}, 502);
   }
 }
