@@ -118,7 +118,7 @@ export async function handler(req, env) {
   const webhook = new URL(req.url).pathname.endsWith("/webhook");
   if (req.method !== "POST") return reply({}, 405);
   if (pending.length)
-    return reply({ error: "Pendiente de activación", pending }, 503);
+    return reply({ error: "Pendiente de activación" }, 503);
   const stripe = new Stripe(key, {
     timeout: 8000,
     maxNetworkRetries: 1,
