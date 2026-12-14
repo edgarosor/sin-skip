@@ -117,9 +117,9 @@ export async function handler(req, env) {
   if (!/^https:\/\/[a-z0-9.-]+$/.test(origin)) pending.push("origin");
   const webhook = new URL(req.url).pathname.endsWith("/webhook");
   if (req.method !== "POST") return reply({}, 405);
-  if (pending.length)
-    return reply({ error: "Pendiente de activación" }, 503);
+  if (pending.length) return reply({ error: "Pendiente de activación" }, 503);
   const stripe = new Stripe(key, {
+    stripeAccount: account,
     timeout: 8000,
     maxNetworkRetries: 1,
     appInfo: { name: "SIN SKIP", version: "1.0.0" },
@@ -171,8 +171,6 @@ export async function handler(req, env) {
         400,
       );
     }
-    if ((await stripe.accounts.retrieve()).id !== account)
-      return reply({}, 503);
     const s = await stripe.checkout.sessions.create(body, {
       idempotencyKey: "order-" + token,
     });
