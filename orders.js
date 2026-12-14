@@ -119,7 +119,11 @@ export async function handler(req, env) {
   if (req.method !== "POST") return reply({}, 405);
   if (pending.length)
     return reply({ error: "Pendiente de activación", pending }, 503);
-  const stripe = new Stripe(key, { timeout: 8000, maxNetworkRetries: 1 });
+  const stripe = new Stripe(key, {
+    timeout: 8000,
+    maxNetworkRetries: 1,
+    appInfo: { name: "SIN SKIP", version: "1.0.0" },
+  });
   if (webhook) {
     let event;
     try {
