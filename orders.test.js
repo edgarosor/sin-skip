@@ -10,14 +10,18 @@ const ids = catalog.map((x) => x.id),
     postal_code: "28001",
   },
   token = crypto.randomUUID();
-test("16 tamaños de carrito y umbral del envío", () => {
-  for (let n = 1; n <= 16; n++) {
+test("Todos los tamaños de carrito y umbral del envío", () => {
+  for (let n = 1; n <= ids.length; n++) {
     const data = order(ids.slice(0, n), address, token, "https://example.org");
     assert.equal(
       data.line_items.reduce((a, x) => a + x.price_data.unit_amount, 0),
       945 * n + (n >= 8 ? 0 : 490),
     );
-    assert.ok(data.metadata.items.length <= 500);
+    const chunks = Object.entries(data.metadata)
+      .filter(([key]) => key.startsWith("items"))
+      .map(([, value]) => value);
+    assert.ok(chunks.every((value) => value.length <= 500));
+    assert.deepEqual(chunks.join(",").split(","), ids.slice(0, n));
   }
 });
 test("Solo destinos peninsulares y referencias válidas", () => {
@@ -48,7 +52,7 @@ test("Verificación idempotente y rechazo de importes incorrectos", async () => 
     livemode: true,
     metadata,
     currency: "eur",
-    amount_total: 945 * 16,
+    amount_total: 945 * ids.length,
   };
   assert.equal(
     await register(client, { ...s, payment_status: "unpaid" }),

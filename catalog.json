@@ -142,5 +142,392 @@
     "description": "La conexión de dos artistas canarios en un proyecto lleno de ritmo y personalidad. Su divertida portada ilustrada y su estilo desenfadado hacen de este cuadro el regalo perfecto para los seguidores de Lucho RK y La Pantera.",
     "spotify": "https://open.spotify.com/album/3NfLFMJll0BlczcIVzDu2m",
     "name": "Cuadro Lucho RK x La Pantera – Ta Fácil | 30×40 cm"
+  },
+  {
+    "id": "jay-wheeler-platonico",
+    "artist": "Jay Wheeler",
+    "title": "Platónico",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/2Xz6s5xkP24hNqWCWHSsww",
+    "name": "Cuadro Jay Wheeler – Platónico | 30×40 cm",
+    "description": "El retrato en gris y la firma en rosa le dan a esta lámina un aire de dedicatoria personal. Cuadro de Jay Wheeler con la portada de «Platónico», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "jay-wheeler-unplugged",
+    "artist": "Jay Wheeler",
+    "title": "Unplugged",
+    "c": 0,
+    "spotify": "https://open.spotify.com/album/1lbc6Fe6ePcHkdmij4jWTJ",
+    "name": "Cuadro Jay Wheeler – Unplugged | 30×40 cm",
+    "description": "Luces de concierto, micrófono en mano y un primer plano que te devuelve a la primera fila. Cuadro de Jay Wheeler con la portada de «Unplugged», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "jay-wheeler-platonicos",
+    "artist": "Jay Wheeler",
+    "title": "Platónicos",
+    "c": 5,
+    "spotify": "https://open.spotify.com/album/5sEpXan86hEcM8eZSAoWhw",
+    "name": "Cuadro Jay Wheeler – Platónicos | 30×40 cm",
+    "description": "Los trazos de colores sobre amarillo convierten el retrato en el centro de tu pared. Cuadro de Jay Wheeler con la portada de «Platónicos», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "jay-wheeler-de-mi-para-ti",
+    "artist": "Jay Wheeler",
+    "title": "De Mí para Ti",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/1GYQWPYnUhpVP2yJ4e8hFK",
+    "name": "Cuadro Jay Wheeler – De Mí para Ti | 30×40 cm",
+    "description": "Una fotografía íntima entre apuntes y dibujos, como una página arrancada de un diario. Cuadro de Jay Wheeler con la portada de «De Mí para Ti», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "jay-wheeler-el-amor-y-yo",
+    "artist": "Jay Wheeler",
+    "title": "El Amor y Yo",
+    "c": 0,
+    "spotify": "https://open.spotify.com/album/0SoLGv62pYVM9w254yM8lf",
+    "name": "Cuadro Jay Wheeler – El Amor y Yo | 30×40 cm",
+    "description": "El árbol a contraluz y el cielo violeta ponen el acento romántico en tu rincón de música. Cuadro de Jay Wheeler con la portada de «El Amor y Yo», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "jay-wheeler-emociones",
+    "artist": "Jay Wheeler",
+    "title": "Emociones",
+    "c": 2,
+    "spotify": "https://open.spotify.com/album/4we3WMZMCvKmk6jfGe6t4t",
+    "name": "Cuadro Jay Wheeler – Emociones | 30×40 cm",
+    "description": "Un destello azul en plena oscuridad. El contraste con el papel blanco enmarca cada canción. Cuadro de Jay Wheeler con la portada de «Emociones», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "jay-wheeler-en-vivo",
+    "artist": "Jay Wheeler",
+    "title": "Jay Wheeler (En Vivo)",
+    "c": 1,
+    "spotify": "https://open.spotify.com/album/5qq7QrnwC09xndOY2J1HtP",
+    "name": "Cuadro Jay Wheeler – Jay Wheeler (En Vivo) | 30×40 cm",
+    "description": "Una cinta de casete sobre fondo azul recupera el encanto de grabar tus canciones favoritas. Cuadro de Jay Wheeler con la portada de «Jay Wheeler (En Vivo)», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "jay-wheeler-emociones-15",
+    "artist": "Jay Wheeler",
+    "title": "Emociones 1.5",
+    "c": 1,
+    "spotify": "https://open.spotify.com/album/1iggkqIrsfiO7RtEFGcaGr",
+    "name": "Cuadro Jay Wheeler – Emociones 1.5 | 30×40 cm",
+    "description": "Un mosaico de escenas en azul y violeta para quienes guardan un recuerdo distinto de cada tema. Cuadro de Jay Wheeler con la portada de «Emociones 1.5», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "jay-wheeler-trappii",
+    "artist": "Jay Wheeler",
+    "title": "TRAPPii",
+    "c": 2,
+    "spotify": "https://open.spotify.com/album/1EcwiKaYxKwOWsnju1rwHT",
+    "name": "Cuadro Jay Wheeler – TRAPPii | 30×40 cm",
+    "description": "El corazón azul sobre negro concentra toda la atención en el centro de esta portada. Cuadro de Jay Wheeler con la portada de «TRAPPii», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "jay-wheeler-musica-buena-para-dias-malos",
+    "artist": "Jay Wheeler",
+    "title": "Música Buena para Días Malos",
+    "c": 4,
+    "spotify": "https://open.spotify.com/album/2PEIXega9N5OkMHBrcvcHG",
+    "name": "Cuadro Jay Wheeler – Música Buena para Días Malos | 30×40 cm",
+    "description": "Un perfil mecánico lleno de flores combina verdes suaves y detalles que invitan a mirar de cerca. Cuadro de Jay Wheeler con la portada de «Música Buena para Días Malos», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "jay-wheeler-girasoles",
+    "artist": "Jay Wheeler",
+    "title": "Girasoles",
+    "c": 5,
+    "spotify": "https://open.spotify.com/album/2mk78J70fArsjx0EG7Xi6R",
+    "name": "Cuadro Jay Wheeler – Girasoles | 30×40 cm",
+    "description": "Un ramo de girasoles sustituye al rostro en este retrato de luz cálida y fondo oscuro. Cuadro de Jay Wheeler con la portada de «Girasoles», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "jay-wheeler-la-voz-favorita",
+    "artist": "Jay Wheeler",
+    "title": "La Voz Favorita",
+    "c": 2,
+    "spotify": "https://open.spotify.com/album/1g4gOThJ1Go0FCkj8gLgWQ",
+    "name": "Cuadro Jay Wheeler – La Voz Favorita | 30×40 cm",
+    "description": "Una chispa ilumina el paisaje en blanco y negro. Ideal para combinar con otras portadas monocromas. Cuadro de Jay Wheeler con la portada de «La Voz Favorita», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "mora-estrella",
+    "artist": "Mora",
+    "title": "Estrella",
+    "c": 1,
+    "spotify": "https://open.spotify.com/album/0SoJvPHbKVhvmVJOp3kzp3",
+    "name": "Cuadro Mora – Estrella | 30×40 cm",
+    "description": "El azul profundo del estudio y el dibujo de la pared dan protagonismo a la escena de infancia. Cuadro de Mora con la portada de «Estrella», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "mora-lo-mismo-de-siempre",
+    "artist": "Mora",
+    "title": "Lo Mismo de Siempre",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/3beZ5DRcWVTpXaU3ViLIF6",
+    "name": "Cuadro Mora – Lo Mismo de Siempre | 30×40 cm",
+    "description": "Una habitación vista desde la puerta, bañada en luz ámbar, convierte una escena cotidiana en un recuerdo. Cuadro de Mora con la portada de «Lo Mismo de Siempre», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "mora-microdosis",
+    "artist": "Mora",
+    "title": "Microdosis",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/0QLDQG7Jx78rEUDW03IhHC",
+    "name": "Cuadro Mora – Microdosis | 30×40 cm",
+    "description": "La casa, el cielo rosa y el rótulo amarillo llevan el aire de una fotografía familiar a tu pared. Cuadro de Mora con la portada de «Microdosis», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "mora-paraiso",
+    "artist": "Mora",
+    "title": "Paraíso",
+    "c": 0,
+    "spotify": "https://open.spotify.com/album/7b3PrkHcWx17AQwlI2M1Uc",
+    "name": "Cuadro Mora – Paraíso | 30×40 cm",
+    "description": "La silueta de un árbol recorta un atardecer naranja junto al agua. Una ventana al verano durante todo el año. Cuadro de Mora con la portada de «Paraíso», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "mora-primer-dia-de-clases",
+    "artist": "Mora",
+    "title": "Primer Día de Clases",
+    "c": 0,
+    "spotify": "https://open.spotify.com/album/5r8T7S23cVDSd7a045h4N5",
+    "name": "Cuadro Mora – Primer Día de Clases | 30×40 cm",
+    "description": "Zapatillas rojas, calcetines blancos y un encuadre inesperado para darle ritmo a tu estudio. Cuadro de Mora con la portada de «Primer Día de Clases», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-29-de-febrero",
+    "artist": "Morat",
+    "title": "29 de Febrero",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/6gSx4bHM5IKggfBf53EVZL",
+    "name": "Cuadro Morat – 29 de Febrero | 30×40 cm",
+    "description": "La banda bajo los arcos blancos y la paleta de arena encajan en una pared de tonos claros. Cuadro de Morat con la portada de «29 de Febrero», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-a-donde-vamos",
+    "artist": "Morat",
+    "title": "¿A Dónde Vamos?",
+    "c": 4,
+    "spotify": "https://open.spotify.com/album/01R2vYq9iDhn4ZXtM5dd7i",
+    "name": "Cuadro Morat – ¿A Dónde Vamos? | 30×40 cm",
+    "description": "Una puerta verde y un collage de recuerdos invitan a recorrer las canciones del álbum. Cuadro de Morat con la portada de «¿A Dónde Vamos?», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-antes-de-que-amanezca-endel",
+    "artist": "Morat",
+    "title": "Antes de Que Amanezca – Endel",
+    "c": 1,
+    "spotify": "https://open.spotify.com/album/0VIfZYnlu8W1jLkfDE20On",
+    "name": "Cuadro Morat – Antes de Que Amanezca – Endel | 30×40 cm",
+    "description": "Dos ondas en naranja y azul se encuentran bajo una franja negra en esta edición de líneas suaves. Cuadro de Morat con la portada de «Antes de Que Amanezca – Endel», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-antes-de-que-amanezca",
+    "artist": "Morat",
+    "title": "Antes de Que Amanezca",
+    "c": 1,
+    "spotify": "https://open.spotify.com/album/2gg7wgRW4yK27ex7rNvWuW",
+    "name": "Cuadro Morat – Antes de Que Amanezca | 30×40 cm",
+    "description": "El collage de retratos entre olas y montañas recoge la complicidad de la banda. Cuadro de Morat con la portada de «Antes de Que Amanezca», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-balas-perdidas-edicion-especial",
+    "artist": "Morat",
+    "title": "Balas Perdidas (Edición Especial)",
+    "c": 2,
+    "spotify": "https://open.spotify.com/album/1o5GGiUcnDHS9Y6OK9VBTM",
+    "name": "Cuadro Morat – Balas Perdidas (Edición Especial) | 30×40 cm",
+    "description": "Flores y pequeños objetos se dispersan sobre el fondo negro de esta edición especial para coleccionistas. Cuadro de Morat con la portada de «Balas Perdidas (Edición Especial)», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-balas-perdidas",
+    "artist": "Morat",
+    "title": "Balas Perdidas",
+    "c": 2,
+    "spotify": "https://open.spotify.com/album/43mAHKPa4iB2er88lxD9Q8",
+    "name": "Cuadro Morat – Balas Perdidas | 30×40 cm",
+    "description": "El ramo iluminado sobre negro destaca incluso a distancia. Una pieza para acompañar tus baladas favoritas. Cuadro de Morat con la portada de «Balas Perdidas», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-canta-con-morat",
+    "artist": "Morat",
+    "title": "Canta con Morat",
+    "c": 1,
+    "spotify": "https://open.spotify.com/album/3ZPCDjEmiEkeq0QoRQoNcH",
+    "name": "Cuadro Morat – Canta con Morat | 30×40 cm",
+    "description": "La fotografía junto al mural azul invita a recordar esos estribillos que te sabes de memoria. Cuadro de Morat con la portada de «Canta con Morat», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-de-fiesta-con-morat",
+    "artist": "Morat",
+    "title": "De Fiesta con Morat",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/5gDHVGwhOjv4UnhpXAJU9e",
+    "name": "Cuadro Morat – De Fiesta con Morat | 30×40 cm",
+    "description": "Una escena urbana de la banda al aire libre para el rincón donde empiezan las reuniones con amigos. Cuadro de Morat con la portada de «De Fiesta con Morat», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-de-gira-con-morat",
+    "artist": "Morat",
+    "title": "De Gira con Morat",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/06EBBne1tuuCgyMN6jEGMc",
+    "name": "Cuadro Morat – De Gira con Morat | 30×40 cm",
+    "description": "Una instantánea de los cuatro bajo los arcos para guardar el recuerdo de tu concierto favorito. Cuadro de Morat con la portada de «De Gira con Morat», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-enamorate-con-morat",
+    "artist": "Morat",
+    "title": "Enamórate con Morat",
+    "c": 0,
+    "spotify": "https://open.spotify.com/album/2Y3h78pbbnnnU3WZY89YNp",
+    "name": "Cuadro Morat – Enamórate con Morat | 30×40 cm",
+    "description": "El logotipo rojo sobre el retrato de la banda convierte esta selección en un regalo para compartir. Cuadro de Morat con la portada de «Enamórate con Morat», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-grabado-en-madera-ep",
+    "artist": "Morat",
+    "title": "Grabado en Madera EP",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/2IwFiyMUgfbR6vA3JSTXIc",
+    "name": "Cuadro Morat – Grabado en Madera EP | 30×40 cm",
+    "description": "La textura de la madera y el paisaje de tonos tierra combinan especialmente bien con muebles de roble. Cuadro de Morat con la portada de «Grabado en Madera EP», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-si-ayer-fuera-hoy",
+    "artist": "Morat",
+    "title": "Si Ayer Fuera Hoy",
+    "c": 1,
+    "spotify": "https://open.spotify.com/album/1BUb9ayIoyy6T3iwMscDts",
+    "name": "Cuadro Morat – Si Ayer Fuera Hoy | 30×40 cm",
+    "description": "Un sol enorme sobre un paisaje nevado llena de luz y tonos pastel la composición. Cuadro de Morat con la portada de «Si Ayer Fuera Hoy», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-sobre-el-amor-y-sus-efectos-secundarios-15-temas",
+    "artist": "Morat",
+    "title": "Sobre el Amor y Sus Efectos Secundarios (15 temas)",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/7tPz6T5lFv998HZc0O0Wh2",
+    "name": "Cuadro Morat – Sobre el Amor y Sus Efectos Secundarios (15 temas) | 30×40 cm",
+    "description": "El retrato de la banda y el sello en granate acompañan el listado de quince canciones de esta versión. Cuadro de Morat con la portada de «Sobre el Amor y Sus Efectos Secundarios (15 temas)», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-sobre-el-amor-y-sus-efectos-secundarios-edicion-especial",
+    "artist": "Morat",
+    "title": "Sobre el Amor y Sus Efectos Secundarios (Edición Especial)",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/7EHPmV9Jm3PIc0SK90ISIR",
+    "name": "Cuadro Morat – Sobre el Amor y Sus Efectos Secundarios (Edición Especial) | 30×40 cm",
+    "description": "El sello verde distingue esta edición especial sobre el fondo de madera clara. Cuadro de Morat con la portada de «Sobre el Amor y Sus Efectos Secundarios (Edición Especial)», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-sobre-el-amor-y-sus-efectos-secundarios",
+    "artist": "Morat",
+    "title": "Sobre el Amor y Sus Efectos Secundarios",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/50eHcXc4qede9mUKCYOuoz",
+    "name": "Cuadro Morat – Sobre el Amor y Sus Efectos Secundarios | 30×40 cm",
+    "description": "La portada en tonos naturales con el emblema granate recupera la imagen de los primeros años del grupo. Cuadro de Morat con la portada de «Sobre el Amor y Sus Efectos Secundarios», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "morat-ya-es-manana",
+    "artist": "Morat",
+    "title": "Ya Es Mañana",
+    "c": 0,
+    "spotify": "https://open.spotify.com/album/3ImR4LsUQPbMKCa8FCuFYO",
+    "name": "Cuadro Morat – Ya Es Mañana | 30×40 cm",
+    "description": "La mesa vista desde arriba reúne a la banda en una escena llena de detalles y contrastes rojos. Cuadro de Morat con la portada de «Ya Es Mañana», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "quevedo-buenas-noches",
+    "artist": "Quevedo",
+    "title": "Buenas Noches",
+    "c": 2,
+    "spotify": "https://open.spotify.com/album/3V2ApPxUSquOkjLQU3wmjh",
+    "name": "Cuadro Quevedo – Buenas Noches | 30×40 cm",
+    "description": "El reflejo en las gafas y los micrófonos en primer plano llevan el ambiente de un estreno a tu pared. Cuadro de Quevedo con la portada de «Buenas Noches», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "quevedo-donde-quiero-estar",
+    "artist": "Quevedo",
+    "title": "Donde Quiero Estar",
+    "c": 1,
+    "spotify": "https://open.spotify.com/album/156gxGFDxadwiIC3Bfwmj3",
+    "name": "Cuadro Quevedo – Donde Quiero Estar | 30×40 cm",
+    "description": "El retrato de Quevedo bajo un cielo azul aporta luz a la habitación y deja a la vista las dieciséis canciones. Cuadro de Quevedo con la portada de «Donde Quiero Estar», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "quevedo-el-baifo",
+    "artist": "Quevedo",
+    "title": "El Baifo",
+    "c": 5,
+    "spotify": "https://open.spotify.com/album/7a8QhNYgKmcaulK82zQjR5",
+    "name": "Cuadro Quevedo – El Baifo | 30×40 cm",
+    "description": "El perfil geométrico entre hojas verdes, rojos y azules convierte la portada en una ilustración llena de color. Cuadro de Quevedo con la portada de «El Baifo», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "rosalia-el-mal-querer",
+    "artist": "Rosalía",
+    "title": "El Mal Querer",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/355bjCHzRJztCzaG5Za4gq",
+    "name": "Cuadro Rosalía – El Mal Querer | 30×40 cm",
+    "description": "El círculo dorado sobre las nubes enmarca la figura de Rosalía y aporta luz a una pared oscura. Cuadro de Rosalía con la portada de «El Mal Querer», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "rosalia-los-angeles",
+    "artist": "Rosalía",
+    "title": "Los Ángeles",
+    "c": 2,
+    "spotify": "https://open.spotify.com/album/7mGsUwMuhsKiOKx9X9k7tj",
+    "name": "Cuadro Rosalía – Los Ángeles | 30×40 cm",
+    "description": "La mirada en blanco y negro ocupa todo el encuadre. El marco negro prolonga el contraste del retrato. Cuadro de Rosalía con la portada de «Los Ángeles», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "rosalia-lux-complete-works",
+    "artist": "Rosalía",
+    "title": "LUX (Complete Works)",
+    "c": 3,
+    "spotify": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU",
+    "name": "Cuadro Rosalía – LUX (Complete Works) | 30×40 cm",
+    "description": "El fondo dorado distingue esta edición de LUX y realza los pliegues blancos del retrato. Cuadro de Rosalía con la portada de «LUX (Complete Works)», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "rosalia-lux",
+    "artist": "Rosalía",
+    "title": "LUX",
+    "c": 1,
+    "spotify": "https://open.spotify.com/album/3SUEJULSGgBDG1j4GQhfYY",
+    "name": "Cuadro Rosalía – LUX | 30×40 cm",
+    "description": "El perfil de Rosalía en blanco sobre azul grisáceo aporta una pausa visual entre portadas de colores intensos. Cuadro de Rosalía con la portada de «LUX», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "rosalia-motomami-plus",
+    "artist": "Rosalía",
+    "title": "MOTOMAMI +",
+    "c": 0,
+    "spotify": "https://open.spotify.com/album/3zbiiu3JTibw0esC7eoMXr",
+    "name": "Cuadro Rosalía – MOTOMAMI + | 30×40 cm",
+    "description": "El rojo intenso detrás del casco distingue la edición ampliada y combina con la portada blanca original. Cuadro de Rosalía con la portada de «MOTOMAMI +», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "rosalia-motomami",
+    "artist": "Rosalía",
+    "title": "MOTOMAMI",
+    "c": 2,
+    "spotify": "https://open.spotify.com/album/6jbtHi5R0jMXoliU2OS0lo",
+    "name": "Cuadro Rosalía – MOTOMAMI | 30×40 cm",
+    "description": "El casco negro y el fondo blanco dan a la silueta toda la fuerza de un cartel gráfico. Cuadro de Rosalía con la portada de «MOTOMAMI», listado de canciones y QR de Spotify."
+  },
+  {
+    "id": "rosalia-rr",
+    "artist": "Rosalía",
+    "title": "RR",
+    "c": 0,
+    "spotify": "https://open.spotify.com/album/50uChhk7AKkzDKytDixjYW",
+    "name": "Cuadro Rosalía – RR | 30×40 cm",
+    "description": "Dos iniciales negras sobre rojo oscuro para recordar las tres canciones que comparten Rosalía y Rauw Alejandro. Cuadro de Rosalía con la portada de «RR», listado de canciones y QR de Spotify."
   }
 ]

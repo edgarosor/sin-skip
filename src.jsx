@@ -37,7 +37,17 @@ const works = catalog.map((x) => ({
   p: sale,
   img: window.art?.[x.id + ".jpg"] || x.id + ".jpg",
 }));
-const styles = ["Bad Bunny", "La Pantera", "Lucho RK", "J Balvin"],
+const styles = [
+    "Bad Bunny",
+    "La Pantera",
+    "Lucho RK",
+    "J Balvin",
+    "Jay Wheeler",
+    "Mora",
+    "Morat",
+    "Quevedo",
+    "Rosalía",
+  ],
   colors = ["#e8562a", "#417eab", "#272727", "#dbccbd", "#59704b", "#fed42a"],
   frames = ["Negro mate"],
   fees = [0],
@@ -226,7 +236,7 @@ function App() {
     },
     list = works.filter(
       (x) =>
-        (s < 0 || x.artist.includes(styles[s])) &&
+        (s < 0 || x.artist.split(" x ").includes(styles[s])) &&
         (c < 0 || x.c === c) &&
         normalize(x.name).includes(normalize(query)),
     ),
@@ -405,7 +415,7 @@ function App() {
           </div>
           <div className="flex flex-wrap gap-2 my-7">
             <input
-              className="pill grow min-w-0"
+              className="pill grow min-w-0 basis-full"
               type="search"
               aria-label="Buscar álbum o artista"
               placeholder="Buscar álbum o artista"
@@ -478,7 +488,7 @@ function App() {
                     Vista en pared
                   </button>
                 </div>
-                <div className="flex justify-between items-center mt-3">
+                <div className="flex flex-wrap justify-between gap-2 items-center mt-3">
                   <div>
                     <p>{x.artist}</p>
                     <h3>
@@ -719,7 +729,10 @@ function App() {
                             required
                           />
                         ))}
-                        <p className="mt-4">Pago con tarjeta o Apple Pay en dispositivos compatibles.</p>
+                        <p className="mt-4">
+                          Pago con tarjeta o Apple Pay en dispositivos
+                          compatibles.
+                        </p>
                         <button className="cta mt-4" disabled={busy}>
                           {busy ? "Abriendo Stripe…" : "Pagar con Stripe"}{" "}
                           <ArrowRight />

@@ -29,9 +29,16 @@ export function order(ids, address, token, origin) {
     throw Error("postcode");
   const metadata = {
     store,
-    items: ids.join(","),
+
     reference: token.slice(0, 8).toUpperCase(),
   };
+  let part = 1,
+    field = "items";
+  for (const id of ids) {
+    if ((metadata[field]?.length ?? 0) + id.length + 1 > 500)
+      field = "items_" + ++part;
+    metadata[field] = metadata[field] ? metadata[field] + "," + id : id;
+  }
   return {
     mode: "payment",
     allowed_payment_method_types: ["card"],
@@ -83,6 +90,9 @@ export async function register(client, s) {
   )
     return false;
   const ids = s.metadata.items.split(",");
+  for (let i = 2; s.metadata["items_" + i]; i++) {
+    ids.push(...s.metadata["items_" + i].split(","));
+  }
   if (
     !ids.length ||
     new Set(ids).size !== ids.length ||

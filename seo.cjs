@@ -34,6 +34,6 @@ for (let x of items)
 page(
   "index",
   "SIN SKIP · Cuadros de álbumes musicales",
-  "Cuadros de Bad Bunny, La Pantera y Lucho RK con marco negro de 30 × 40 cm y código QR de Spotify.",
+  "Cuadros de Bad Bunny, La Pantera, Lucho RK, Jay Wheeler, Mora, Morat, Quevedo y Rosalía con marco negro de 30 × 40 cm y código QR de Spotify.",
   items.map((x) => '<a href="' + x.id + '.html">' + x.name + "</a>").join(" "),
 );
